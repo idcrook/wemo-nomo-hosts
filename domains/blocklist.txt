@@ -6,10 +6,13 @@
 #  - https://www.reddit.com/r/WeMo/comments/1qsx9q4/todays_the_day/
 #
 
-### pinging
-heartbeat.xwemo.com
-heartbeat.lswf.net
-www.belkin.com
+# ### pinging
+#
+# Changing these to point to 127.0.0.1 using Local DNS Settings in pihole
+#
+# heartbeat.xwemo.com
+# heartbeat.lswf.net
+# www.belkin.com
 
 ### TCP connections
 nat.wemo2.com
