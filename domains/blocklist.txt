@@ -1,0 +1,24 @@
+# Belkin completely stopped supporting their WeMo devices, but they keep
+# working locally (e. g., Homebridge, or Home Assistant) with their existing
+# (un-updated) firmare.
+#
+# List sourced originally at
+#  - https://www.reddit.com/r/WeMo/comments/1qsx9q4/todays_the_day/
+#
+
+### pinging
+heartbeat.xwemo.com
+heartbeat.lswf.net
+www.belkin.com
+
+### TCP connections
+nat.wemo2.com
+api.xbcs.net
+a38uzlrxc8a6s4-ats.iot.us-east-1.amazonaws.com
+
+
+### **TODO*** NTP: maybe point to local NTP server?
+# 0.linksys.pool.ntp.org
+# 1.linksys.pool.ntp.org
+# 2.linksys.pool.ntp.org
+# 3.linksys.pool.ntp.org
