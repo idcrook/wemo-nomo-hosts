@@ -8,11 +8,12 @@
 
 # ### pinging
 #
-# Changing these to point to 127.0.0.1 using Local DNS Settings in pihole
+# Alternatively, could change these to point to 127.0.0.1 using Local DNS
+# Settings in pihole
 #
-# heartbeat.xwemo.com
-# heartbeat.lswf.net
-# www.belkin.com
+heartbeat.xwemo.com
+heartbeat.lswf.net
+www.belkin.com
 
 ### TCP connections
 nat.wemo2.com
