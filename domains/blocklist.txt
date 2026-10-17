@@ -15,6 +15,9 @@ heartbeat.xwemo.com
 heartbeat.lswf.net
 www.belkin.com
 
+# added 2026-Oct-17, also looks up deviceapis.xwemo.com.whatever for internal domain
+deviceapis.xwemo.com
+
 ### TCP connections
 nat.wemo2.com
 api.xbcs.net
