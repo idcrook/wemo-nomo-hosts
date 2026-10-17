@@ -16,7 +16,7 @@ heartbeat.lswf.net
 www.belkin.com
 
 # added 2026-Oct-17, also looks up deviceapis.xwemo.com.whatever for internal domain
-deviceapis.xwemo.com
+#leave out of this list; manually deny in pi-hole interface# deviceapis.xwemo.com
 
 ### TCP connections
 nat.wemo2.com
